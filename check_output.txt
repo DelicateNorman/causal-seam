@@ -1,0 +1,17 @@
+python3 -B submission/modes.py
+retarded-minus-advanced sign and B smearing: coefficient 2 only
+sheet symplecticity and cross commutator controls passed
+exit 0
+
+python3 -B submission/critical.py
+step cutoff 2 squared cost 4.0
+step cutoff 16 squared cost 8.08720169
+step cutoff 256 squared cost 13.63108567
+step cutoff 4096 squared cost 19.17625804
+18 full band sums including infinite tails passed
+strict positivity break checked including equality and V=0
+Bessel PDE through degree 63 and alternating bounds, wrong mass rejected
+exit 0
+
+python3 -B render.py
+exit 0
